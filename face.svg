@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="a red face with two big glossy eyes, blinking">
+<defs>
+<radialGradient id="skin" cx=".5" cy=".3" r=".75"><stop offset="0" stop-color="#ff5346"/><stop offset="1" stop-color="#e62a21"/></radialGradient>
+<radialGradient id="ball" cx=".5" cy=".42" r=".58"><stop offset="0" stop-color="#170605"/><stop offset=".72" stop-color="#0a0202"/><stop offset="1" stop-color="#4a0f0b"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="420" rx="28"/></clipPath>
+<g id="eye"><circle r="137" cy="4" fill="#ff9087"/><circle r="135" fill="url(#ball)"/><ellipse cx="56" cy="-66" rx="30" ry="21" transform="rotate(-34 56 -66)" fill="#fff"/><circle cx="-54" cy="56" r="6" fill="#fff" opacity=".7"/></g>
+</defs>
+<style>
+.look{animation:look 9s ease-in-out infinite}
+.lid{animation:blink 9s infinite}
+@keyframes look{0%,22%,100%{transform:translate(0,0)}27%,46%{transform:translate(-26px,8px)}52%,72%{transform:translate(28px,-6px)}78%{transform:translate(0,0)}}
+@keyframes blink{0%,23%,27%,49%,53%,86%,90%,100%{transform:scaleY(1)}25%,51%,88%{transform:scaleY(.03)}}
+@media(prefers-reduced-motion:reduce){.look,.lid{animation:none}}
+</style>
+<g clip-path="url(#card)"><rect width="1200" height="420" fill="url(#skin)"/>
+<g class="look"><g transform="translate(340 210)"><g class="lid"><use href="#eye"/></g></g><g transform="translate(860 210)"><g class="lid"><use href="#eye"/></g></g></g></g>
+</svg>
