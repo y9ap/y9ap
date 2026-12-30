@@ -6,13 +6,7 @@
   <img src="mark.svg" alt="Mark, a chess engine in c++" width="32%">
 </p>
 
-hey, i'm yap. i build things for the browser, mostly places to play games and get around the web without leaving the tab.
-
-**mosi** is the main one. a big game library, a built in browser with its own tabs, music, and themes you can switch.
-
-**iCade** is its sibling. a macos style desktop on a computer, an ios style home screen on a phone, with a game store, web apps and widgets inside.
-
-**Mark** is a uci chess engine in a single c++ file.
+hey, i'm yap. i build things for the browser.
 
 i use javascript, node.js, html, css and c++.
 
