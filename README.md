@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://mosi.lol/"><img src="mosi.svg" alt="mosi, games, web and community" width="32%"></a>
   <a href="https://icade.b-cdn.net/static/index.html"><img src="icade.svg" alt="iCade, a desktop in a tab" width="32%"></a>
-  <img src="yapper.svg" alt="Yapper, a self taught chess engine" width="32%">
+  <a href="https://github.com/y9ap/yapper"><img src="yapper.svg" alt="Yapper, a self taught chess engine" width="32%"></a>
 </p>
 
 hey, i'm yap. i build things for the browser.
