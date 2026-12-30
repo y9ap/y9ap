@@ -16,6 +16,6 @@
 </style>
 <rect width="1200" height="520" rx="48" fill="#1c0f0e"/>
 <g class="seat"><rect x="78" y="260" width="1044" height="226" rx="64" fill="#000" opacity=".28"/><rect x="70" y="250" width="1060" height="226" rx="64" fill="url(#p)"/><rect x="71.5" y="251.5" width="1057" height="223" rx="62.5" fill="none" stroke="#fff" stroke-opacity="0.16" stroke-width="2"/><ellipse class="shade" cx="600" cy="270" rx="128" ry="22" fill="#0a0202" opacity=".6"/>
-<text x="600" y="392" text-anchor="middle" font-family="ui-rounded,'Segoe UI',system-ui,-apple-system,sans-serif" font-weight="600" font-size="74" letter-spacing="-3" fill="#fff1ea">yap</text><text x="600" y="436" text-anchor="middle" font-family="ui-rounded,'Segoe UI',system-ui,-apple-system,sans-serif" font-weight="600" font-size="26" fill="#d8b9b0">i make websites and a chess engine.</text></g>
+<text x="600" y="392" text-anchor="middle" font-family="ui-rounded,'Segoe UI',system-ui,-apple-system,sans-serif" font-weight="600" font-size="74" letter-spacing="-3" fill="#fff1ea">yap</text><text x="600" y="436" text-anchor="middle" font-family="ui-rounded,'Segoe UI',system-ui,-apple-system,sans-serif" font-weight="600" font-size="26" fill="#d8b9b0">i make websites, a browser and a chess engine.</text></g>
 <g class="ball"><circle cx="600" cy="162" r="130" fill="url(#s)"/><g class="look"><g transform="translate(525 162)"><g class="lid"><use href="#e"/></g></g><g transform="translate(675 162)"><g class="lid"><use href="#e"/></g></g></g></g>
 </svg>
