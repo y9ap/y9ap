@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="yap. a red ball with big eyes bouncing on a cushion">
+<defs><linearGradient id="p" x2="0" y2="1"><stop offset="0" stop-color="#5d3f3a"/><stop offset=".42" stop-color="#3a201d"/><stop offset=".78" stop-color="#3a201d"/><stop offset="1" stop-color="#22100e"/></linearGradient><radialGradient id="s" cx=".44" cy=".3" r=".75"><stop offset="0" stop-color="#ff5a4d"/><stop offset="1" stop-color="#d8241c"/></radialGradient><radialGradient id="b" cx=".5" cy=".42" r=".58"><stop offset="0" stop-color="#170605"/><stop offset=".72" stop-color="#0a0202"/><stop offset="1" stop-color="#4a0f0b"/></radialGradient>
+<g id="e"><circle r="41" cy="2" fill="#ff9087"/><circle r="40" fill="url(#b)"/><ellipse cx="16" cy="-19" rx="10" ry="7" transform="rotate(-34 16 -19)" fill="#fff"/><circle cx="-16" cy="17" r="2" fill="#fff" opacity=".7"/></g></defs>
+<style>
+.ball{animation:hop 6s infinite;transform-origin:600px 292px}
+.seat{animation:sink 6s infinite;transform-origin:600px 480px}
+.shade{animation:shade 6s infinite;transform-origin:600px 270px}
+.look{animation:look 6s ease-in-out infinite}
+.lid{animation:blink 6s infinite}
+@keyframes hop{0%,55%,100%{transform:none}4%{transform:scale(1.1,.88);animation-timing-function:cubic-bezier(.2,.7,.4,1)}11%{transform:translateY(-34px) scale(.96,1.05);animation-timing-function:cubic-bezier(.6,0,.9,.5)}17%{transform:none}20%{transform:scale(1.15,.8)}24%{transform:scale(.95,1.06)}28%{transform:scale(1.03,.97)}32%{transform:none}75%{transform:scale(1.02,.98)}}
+@keyframes sink{0%,17%,34%,100%{transform:none}21%{transform:scale(1.015,.95)}27%{transform:scale(.996,1.012)}}
+@keyframes shade{0%,17%,100%{transform:none;opacity:.6}11%{transform:scale(.7);opacity:.3}}
+@keyframes look{0%,38%,100%{transform:none}46%,58%{transform:translate(-9px,3px)}66%,80%{transform:translate(9px,-2px)}}
+@keyframes blink{0%,9%,13%,60%,64%,100%{transform:none}11%,62%{transform:scaleY(.04)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="520" rx="48" fill="#1c0f0e"/>
+<g class="seat"><rect x="78" y="260" width="1044" height="226" rx="64" fill="#000" opacity=".28"/><rect x="70" y="250" width="1060" height="226" rx="64" fill="url(#p)"/><rect x="71.5" y="251.5" width="1057" height="223" rx="62.5" fill="none" stroke="#fff" stroke-opacity="0.16" stroke-width="2"/><ellipse class="shade" cx="600" cy="270" rx="128" ry="22" fill="#0a0202" opacity=".6"/>
+<text x="600" y="392" text-anchor="middle" font-family="ui-rounded,'Segoe UI',system-ui,-apple-system,sans-serif" font-weight="600" font-size="74" letter-spacing="-3" fill="#fff1ea">yap</text><text x="600" y="436" text-anchor="middle" font-family="ui-rounded,'Segoe UI',system-ui,-apple-system,sans-serif" font-weight="600" font-size="26" fill="#d8b9b0">i make websites and a chess engine.</text></g>
+<g class="ball"><circle cx="600" cy="162" r="130" fill="url(#s)"/><g class="look"><g transform="translate(525 162)"><g class="lid"><use href="#e"/></g></g><g transform="translate(675 162)"><g class="lid"><use href="#e"/></g></g></g></g>
+</svg>

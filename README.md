@@ -1,4 +1,4 @@
-<img src="face.svg" alt="yap. a red ball with big eyes bouncing on a cushion" width="100%">
+<img src="guy.svg" alt="yap. a red ball with big eyes bouncing on a cushion" width="100%">
 
 <p align="center">
   <a href="https://mosi.lol/"><img src="mosi.svg" alt="mosi, games, web and community" width="32%"></a>
